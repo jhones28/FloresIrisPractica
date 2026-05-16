@@ -1,0 +1,5 @@
+streamlit
+pyngrok
+numpy
+joblib
+scikit-learn
